@@ -1,0 +1,19 @@
+# Node dependencies
+frontend/node_modules/
+**/node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Python cache and artifacts
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Build outputs
+build/
+dist/
+**/build/
+**/dist/
